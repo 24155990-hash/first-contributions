@@ -6,6 +6,7 @@ Hello Everyone
 - [Litheswar M](https://github.com/Litheswar)
 - [Shambhavi Singh]( https://github.com/Shambaby/first-contributions/pull/new/sham2-branch)
 - [yash chauhan  ](https://github.com/Yash-Chauhan22/first-contributions.git)
+- [Niharika Singh](https://github.com/24155990-hash)
 - [Moksha](https://github.com/mokshalakkur24)
 - [Kresha Jain](https://github.com/KreshaJain)
 - [Jason Lu](https://github.com/jason-luuuuu)
